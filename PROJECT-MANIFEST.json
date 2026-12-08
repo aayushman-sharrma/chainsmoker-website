@@ -1,0 +1,27 @@
+{
+  "entry_point": "index.html",
+  "stylesheets": [
+    "css/styles.css"
+  ],
+  "scripts": [
+    "js/script.js"
+  ],
+  "local_images": [
+    "image-01.png",
+    "image-02.webp",
+    "image-03.webp",
+    "image-04.webp",
+    "image-05.webp",
+    "image-06.webp"
+  ],
+  "external_resources": [
+    "Google Fonts",
+    "Unsplash image URLs",
+    "Google Maps embed"
+  ],
+  "technologies": [
+    "HTML5",
+    "CSS3",
+    "Vanilla JavaScript"
+  ]
+}
